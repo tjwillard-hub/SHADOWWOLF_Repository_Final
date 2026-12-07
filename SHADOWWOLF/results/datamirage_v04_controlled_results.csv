@@ -1,0 +1,4 @@
+evaluation,test_cases,passed,failed,pass_rate
+TLS configuration discovery,8,8,0,1.0
+X.509 certificate discovery,7,7,0,1.0
+QUANTUMSENTINEL classification,4,4,0,1.0

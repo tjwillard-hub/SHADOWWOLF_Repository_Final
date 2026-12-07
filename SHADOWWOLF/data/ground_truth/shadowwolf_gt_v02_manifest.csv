@@ -1,0 +1,16 @@
+case_id,evaluation_task,source_file,expected_condition,ground_truth,ground_truth_basis,prediction,notes
+GT-01,TLS protocol setting detection,data/SHADOWWOLF-GT/configs/gt01_tls12_tls13.conf,MinProtocol=TLSv1.2; MaxProtocol=TLSv1.3,1,Independent configuration inspection,1.0,TLS 1.2–1.3 range
+GT-02,TLS protocol setting detection,data/SHADOWWOLF-GT/configs/gt02_tls13_only.conf,MinProtocol=TLSv1.3; MaxProtocol=TLSv1.3,1,Independent configuration inspection,1.0,TLS 1.3 only
+GT-03,TLS protocol setting detection,data/SHADOWWOLF-GT/configs/gt03_tls12_only.conf,MinProtocol=TLSv1.2; MaxProtocol=TLSv1.2,1,Independent configuration inspection,1.0,TLS 1.2 only
+GT-04,Certificate public-key detection,data/SHADOWWOLF-GT/certificates/gt04_rsa2048.pem,RSA public key; 2048 bits,1,Independent X.509 public-key inspection,1.0,RSA-2048 certificate
+GT-05,Certificate public-key detection,data/SHADOWWOLF-GT/certificates/gt05_ecdsa_p256.pem,EC public key; secp256r1; 256 bits,1,Independent X.509 public-key inspection,1.0,EC P-256 certificate
+GT-06,Certificate public-key detection,data/SHADOWWOLF-GT/certificates/gt06_rsa3072.pem,RSA public key; 3072 bits,1,Independent X.509 public-key inspection,1.0,RSA-3072 certificate
+GT-07,TLS protocol setting detection,data/SHADOWWOLF-GT/configs/gt07_negative.conf,No explicit MinProtocol or MaxProtocol,0,Independent configuration inspection,0.0,Negative TLS protocol setting case
+GT-08,TLS protocol setting detection,data/SHADOWWOLF-GT/configs/gt08_tls13_cipher.conf,MinProtocol=TLSv1.3; MaxProtocol=TLSv1.3,1,Independent configuration inspection,1.0,TLS 1.3 with cipher settings
+GT-09,TLS protocol setting detection,data/SHADOWWOLF-GT/configs/gt09_tls_range_cipher.conf,MinProtocol=TLSv1.2; MaxProtocol=TLSv1.3,1,Independent configuration inspection,1.0,TLS range with cipher settings
+GT-10,TLS protocol setting detection,data/SHADOWWOLF-GT/configs/gt10_cipher_only.conf,No explicit MinProtocol or MaxProtocol,0,Independent configuration inspection,0.0,Cipher settings without TLS protocol limits
+GT-11,TLS protocol setting detection,data/SHADOWWOLF-GT/configs/gt11_application_only.conf,No explicit MinProtocol or MaxProtocol,0,Independent configuration inspection,0.0,Unrelated application settings
+GT-12,Certificate public-key detection,data/SHADOWWOLF-GT/certificates/gt12_rsa4096.pem,RSA public key; 4096 bits,1,Independent X.509 certificate inspection,1.0,Valid RSA-4096 certificate
+GT-13,Certificate public-key detection,data/SHADOWWOLF-GT/certificates/gt13_ecdsa_p384.pem,EC public key; secp384r1; 384 bits,1,Independent X.509 certificate inspection,1.0,Valid EC P-384 certificate
+GT-14,Certificate public-key detection,data/SHADOWWOLF-GT/certificates/gt14_invalid.pem,Invalid PEM; no valid X.509 certificate,0,Independent X.509 parsing failure,0.0,Malformed certificate data
+GT-15,Certificate public-key detection,data/SHADOWWOLF-GT/certificates/gt15_not_certificate.txt,No valid X.509 certificate,0,Independent X.509 parsing failure,0.0,Non-certificate text file

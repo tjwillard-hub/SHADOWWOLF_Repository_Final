@@ -1,0 +1,8 @@
+test_id,test_type,expected,observed,passed,status
+GT-01,OpenSSL configuration,"{'MinProtocol': 'TLSv1.2', 'MaxProtocol': 'TLSv1.3'}","{'MinProtocol': 'TLSv1.2', 'MaxProtocol': 'TLSv1.3'}",True,PASS
+GT-02,OpenSSL configuration,"{'MinProtocol': 'TLSv1.3', 'MaxProtocol': 'TLSv1.3'}","{'MinProtocol': 'TLSv1.3', 'MaxProtocol': 'TLSv1.3'}",True,PASS
+GT-03,OpenSSL configuration,"{'MinProtocol': 'TLSv1.2', 'MaxProtocol': 'TLSv1.2'}","{'MinProtocol': 'TLSv1.2', 'MaxProtocol': 'TLSv1.2'}",True,PASS
+GT-04,X.509 certificate,RSA / 2048 bits,RSA / 2048 bits,True,PASS
+GT-05,X.509 certificate,EC / 256 bits,EC / 256 bits,True,PASS
+GT-06,X.509 certificate,RSA / 3072 bits,RSA / 3072 bits,True,PASS
+GT-07,Negative configuration,No cryptographic settings,0 findings,True,PASS

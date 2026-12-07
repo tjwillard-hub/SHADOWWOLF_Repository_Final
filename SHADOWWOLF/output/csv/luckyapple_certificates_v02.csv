@@ -1,0 +1,2 @@
+source_module,source_file,discovery_type,subject,issuer,serial_number,public_key_algorithm,public_key_size_bits,signature_algorithm_oid,signature_algorithm_name,signature_hash,valid_from,valid_until
+LUCKYAPPLE,shadowwolf_rsa_test.pem,X.509 certificate,CN=SHADOWWOLF-GT Test Certificate,CN=SHADOWWOLF-GT Test Certificate,1d481a94c6017a38f8fc6e86b5c5feeea0c01647,RSA,2048,1.2.840.113549.1.1.11,sha256WithRSAEncryption,sha256,2026-12-07T21:34:11+00:00,2027-01-06T21:34:11+00:00

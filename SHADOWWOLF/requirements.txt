@@ -1,0 +1,7 @@
+# Core runtime dependencies; actual versions recorded by the final notebook.
+pandas>=2.2,<3
+cryptography>=42
+matplotlib>=3.8
+scapy>=2.5
+notebook>=7
+# External dependency (capture mode only): Wireshark/TShark on PATH.

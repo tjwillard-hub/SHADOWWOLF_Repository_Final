@@ -1,0 +1,2 @@
+total_packets,ipv4_packets,ipv6_packets,tcp_packets,udp_packets,other_packets,capture_duration_seconds,processing_time_seconds,packets_per_second
+108369,108369,0,108369,0,0,28905.726340055466,45.573469509000006,2377.8966395920093

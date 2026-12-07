@@ -1,0 +1,2 @@
+SHADOWWOLF-GT negative certificate test.
+This file is not an X.509 certificate.

@@ -1,0 +1,12 @@
+{
+  "mode": "capture",
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "cryptography": "51.0.0",
+    "matplotlib": "3.10.0",
+    "sqlite": "3.45.1",
+    "scapy": "2.8.0",
+    "tshark": "TShark (Wireshark) 4.2.2 (Git v4.2.2 packaged as 4.2.2-1.1build3)."
+  }
+}

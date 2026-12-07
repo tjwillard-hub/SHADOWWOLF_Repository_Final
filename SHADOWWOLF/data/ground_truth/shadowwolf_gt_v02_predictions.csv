@@ -1,0 +1,8 @@
+case_id,evaluation_task,ground_truth,prediction,exact_property_match,observed_details
+GT-01,TLS protocol setting detection,1,1,True,"{""MinProtocol"": ""TLSv1.2"", ""MaxProtocol"": ""TLSv1.3""}"
+GT-02,TLS protocol setting detection,1,1,True,"{""MinProtocol"": ""TLSv1.3"", ""MaxProtocol"": ""TLSv1.3""}"
+GT-03,TLS protocol setting detection,1,1,True,"{""MinProtocol"": ""TLSv1.2"", ""MaxProtocol"": ""TLSv1.2""}"
+GT-04,Certificate public-key detection,1,1,True,"{""algorithms"": [""RSA""], ""key_sizes"": [2048]}"
+GT-05,Certificate public-key detection,1,1,True,"{""algorithms"": [""EC""], ""key_sizes"": [256]}"
+GT-06,Certificate public-key detection,1,1,True,"{""algorithms"": [""RSA""], ""key_sizes"": [3072]}"
+GT-07,TLS protocol setting detection,0,0,True,{}

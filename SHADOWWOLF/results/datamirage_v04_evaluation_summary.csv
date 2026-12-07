@@ -1,0 +1,10 @@
+metric,value,evaluation_type
+Network inventory observations,52546.0,Observational
+System inventory observations,5.0,Observational
+Total inventory observations,52551.0,Observational
+Stored quantum assessments,52551.0,Observational
+Network quantum-vulnerable observations,52166.0,Observational
+Network observations classified quantum-vulnerable (%),99.28,Observational
+Controlled discovery cases passed,15.0,Controlled
+Controlled classification cases passed,4.0,Controlled
+Total controlled cases passed,19.0,Controlled

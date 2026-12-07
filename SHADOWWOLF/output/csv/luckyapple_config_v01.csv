@@ -1,0 +1,5 @@
+source_module,source_file,section,setting,value,discovery_type
+LUCKYAPPLE,openssl_test.conf,tls_settings,MinProtocol,TLSv1.2,OpenSSL configuration
+LUCKYAPPLE,openssl_test.conf,tls_settings,MaxProtocol,TLSv1.3,OpenSSL configuration
+LUCKYAPPLE,openssl_test.conf,tls_settings,CipherString,DEFAULT:@SECLEVEL=2,OpenSSL configuration
+LUCKYAPPLE,openssl_test.conf,tls_settings,Ciphersuites,TLS_AES_256_GCM_SHA384:TLS_AES_128_GCM_SHA256,OpenSSL configuration

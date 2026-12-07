@@ -1,0 +1,5 @@
+case_id,source,expected,actual,quantum_flag,passed
+GT-16,Network,Quantum-vulnerable public-key,Quantum-vulnerable public-key,True,True
+GT-17,Network,Quantum-vulnerable public-key,Quantum-vulnerable public-key,True,True
+GT-18,System,Configuration / not classified,Configuration / not classified,,True
+GT-19,Network,Insufficient evidence,Insufficient evidence,,True

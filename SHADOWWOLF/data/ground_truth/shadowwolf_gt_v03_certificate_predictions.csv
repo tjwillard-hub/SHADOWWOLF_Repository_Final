@@ -1,0 +1,5 @@
+case_id,ground_truth,prediction,status,exact_property_match,observed_algorithm,observed_key_size,error
+GT-12,1,1,Parsed successfully,True,RSA,4096,
+GT-13,1,1,Parsed successfully,True,EC,384,
+GT-14,0,,Parser exception,False,,,"ValueError: Unable to load PEM file. See https://cryptography.io/en/latest/faq/#why-can-t-i-import-my-pem-file for more details. InvalidData(Invalid symbol 45, offset 7.)"
+GT-15,0,,Parser exception,False,,,"ValueError: error parsing asn1 value: ParseError { kind: UnexpectedTag { actual: Tag { value: 19, constructed: false, class: Application } } }"

@@ -1,0 +1,5 @@
+case_id,ground_truth,prediction,exact_property_match,observed_settings
+GT-08,1,1,True,"{'MinProtocol': 'TLSv1.3', 'MaxProtocol': 'TLSv1.3', 'CipherString': 'DEFAULT:@SECLEVEL=2'}"
+GT-09,1,1,True,"{'MinProtocol': 'TLSv1.2', 'MaxProtocol': 'TLSv1.3', 'CipherString': 'HIGH:!aNULL'}"
+GT-10,0,0,True,{'CipherString': 'DEFAULT:@SECLEVEL=2'}
+GT-11,0,0,True,{}
